@@ -4,3 +4,6 @@
 
 ### 制約事項
 Chromeでしか動作しません。
+
+### 診断結果
+[こちらのページ参照](https://github.com/utaibitoshirazu/assessment/wiki/Result)
